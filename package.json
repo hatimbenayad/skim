@@ -1,0 +1,64 @@
+{
+  "name": "skim-browser",
+  "version": "0.1.0",
+  "description": "The 500-token browser for AI agents — raw CDP CLI & local MCP server that cuts webpage token overhead by 95%+.",
+  "license": "MIT",
+  "author": "Hatim Ben Ayad",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hatimbenayad/skim.git"
+  },
+  "homepage": "https://github.com/hatimbenayad/skim#readme",
+  "bugs": {
+    "url": "https://github.com/hatimbenayad/skim/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "skim": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "SPEC.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cdp",
+    "browser",
+    "ai-agents",
+    "claude-code",
+    "cursor",
+    "token-optimization",
+    "cli"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "gpt-tokenizer": "^2.9.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}
