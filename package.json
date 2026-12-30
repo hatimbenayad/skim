@@ -17,7 +17,8 @@
     "node": ">=20.0.0"
   },
   "bin": {
-    "skim": "./dist/cli.js"
+    "skim": "./dist/cli.js",
+    "skim-browser": "./dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
