@@ -6,6 +6,8 @@
 
 **The 500-Token Browser for AI Agents** — a zero-bloat raw Chrome DevTools Protocol (CDP) CLI and local `stdio` MCP server that cuts webpage token overhead by **95%+**.
 
+![skim raw CDP annotated screenshot and <500-token compiled map](docs/demo.png)
+
 Standard browser MCP servers dump 15,000–35,000 tokens of raw DOM or verbose accessibility trees on every page load and require downloading 300MB+ browser bundles. `skim` connects directly to your already-installed **Chrome, Edge, Brave, or Chromium** over native Node `WebSocket` CDP and deterministically compiles any live page into a **`<500`-token interactive map** with numbered element handles (`[1]`, `[2]`, …).
 
 ---
